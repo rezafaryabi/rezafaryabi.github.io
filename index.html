@@ -1,60 +1,631 @@
-<!doctype html>
-<html lang="fa" dir="rtl">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f6faf7">
-  <meta name="description" content="وب‌سایت شخصی رضا فاریابی؛ توسعه‌دهنده Python، معرفی رزومه و پروژه‌های نرم‌افزاری.">
-  <meta property="og:title" content="Reza Faryabi | MacTavish">
-  <meta property="og:description" content="Python Developer · Portfolio & Projects">
-  <meta property="og:image" content="assets/images/reza-faryabi.jpg">
-  <title>رضا فاریابی | MacTavish</title>
-  <link rel="icon" href="assets/images/reza-faryabi.jpg"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/app.css">
-  <style>
-    .hero{min-height:590px}.project-card{display:flex;flex-direction:column;min-height:370px}.project-card .project-link{margin-top:auto}.project-card .cover{font-size:26px}.project-card .cover small{font-size:9px}.contact-note{font-size:11px;color:#c6d8cb}.lang-switch{cursor:pointer}.timeline p{margin:0 0 15px}.skills article{min-height:105px}.cards article[hidden]{display:none!important}
-    @media(max-width:760px){.hero{min-height:auto}.project-card{min-height:0}}
-  </style>
-</head>
-<body>
-<div id="progress"></div>
-<header>
-  <a class="logo" href="#home">M<span>acTavish</span></a><button id="hamb" aria-label="باز کردن منو">☰</button>
-  <nav id="nav"><a href="#home" data-fa="خانه" data-en="Home">خانه</a><a href="#about" data-fa="درباره من" data-en="About">درباره من</a><a href="#skills" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a><a href="#projects" data-fa="پروژه‌ها" data-en="Projects">پروژه‌ها</a><a href="#journey" data-fa="رزومه" data-en="Resume">رزومه</a><a href="#blog" data-fa="نوشته‌ها" data-en="Journal">نوشته‌ها</a><a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a></nav>
-  <div><button class="lang lang-switch" id="language" type="button">EN</button> <button id="theme" aria-label="تغییر پوسته">☾</button></div>
-</header>
-<main>
-<section class="hero wrap" id="home">
-  <div><small class="pill" data-fa="● در حال ساختن ایده‌های تازه" data-en="● Building new ideas">● در حال ساختن ایده‌های تازه</small>
-    <p data-fa="سلام، من رضا فاریابی هستم" data-en="Hello, I am Reza Faryabi">سلام، من رضا فاریابی هستم</p>
-    <h1 data-fa-html="ایده‌ها را به<br><em>تجربه‌های دیجیتال</em><br>تبدیل می‌کنم." data-en-html="Turning ideas into<br><em>digital experiences</em><br>with code.">ایده‌ها را به<br><em>تجربه‌های دیجیتال</em><br>تبدیل می‌کنم.</h1>
-    <p class="muted" data-fa="توسعه‌دهنده Python و سازنده ابزارهای نرم‌افزاری کاربردی؛ علاقه‌مند به طراحی رابط کاربری، اتوماسیون و بینایی ماشین." data-en="Python developer building practical software tools, with interests in user interfaces, automation and computer vision.">توسعه‌دهنده Python و سازنده ابزارهای نرم‌افزاری کاربردی؛ علاقه‌مند به طراحی رابط کاربری، اتوماسیون و بینایی ماشین.</p>
-    <a class="btn" href="#projects" data-fa="مشاهده پروژه‌ها ↓" data-en="Explore projects ↓">مشاهده پروژه‌ها ↓</a> <a class="btn ghost" href="#contact" data-fa="شروع همکاری" data-en="Get in touch">شروع همکاری</a>
-    <div class="social"><a href="https://github.com/rezafaryabi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>　 <small>IRAN · PYTHON DEVELOPER</small></div>
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="#f7faf7" name="theme-color"/>
+  <meta content="وب&zwnj;سایت شخصی رضا فاریابی؛ توسعه&zwnj;دهنده Python و سازنده نرم&zwnj;افزارهای کاربردی، ابزارهای داده&zwnj;محور و پروژه&zwnj;های بینایی ماشین." name="description"/>
+  <meta content="website" property="og:type"/>
+  <meta content="Reza Faryabi &mdash; MacTavish" property="og:title"/>
+  <meta content="Python Developer &middot; Selected Projects &middot; Portfolio" property="og:description"/>
+  <meta content="assets/images/reza-faryabi.jpg" property="og:image"/>
+  <title>
+   رضا فاریابی | MacTavish
+  </title>
+  <link href="assets/images/reza-faryabi.jpg" rel="icon"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+  <link href="assets/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="scroll-progress" id="progress">
   </div>
-  <div class="portrait"><img src="assets/images/reza-faryabi.jpg" alt="تصویر رضا فاریابی"><b>REZA FARYABI</b><small>PYTHON DEVELOPER</small><aside>⌘　Build with purpose</aside></div>
-</section>
-<section class="wrap section" id="about"><small>01 / ABOUT</small><div class="split"><h2 data-fa-html="کنجکاوی، خلاقیت<br>و <em>ساختن.</em>" data-en-html="Curiosity, creativity<br>and <em>building.</em>">کنجکاوی، خلاقیت<br>و <em>ساختن.</em></h2><div><p data-fa="من رضا فاریابی هستم؛ از تبدیل مسئله‌های واقعی به راه‌حل‌های نرم‌افزاری لذت می‌برم. در پروژه‌هایم با Python، رابط کاربری، پایگاه داده و بینایی ماشین کار می‌کنم." data-en="I enjoy turning real-world problems into useful software solutions. My projects involve Python, user interfaces, databases and computer vision.">من رضا فاریابی هستم؛ از تبدیل مسئله‌های واقعی به راه‌حل‌های نرم‌افزاری لذت می‌برم. در پروژه‌هایم با Python، رابط کاربری، پایگاه داده و بینایی ماشین کار می‌کنم.</p><p data-fa="این وب‌سایت مجموعه‌ای از مسیر یادگیری، پروژه‌های کاربردی و تجربه‌های من است؛ و به‌مرور کامل‌تر خواهد شد." data-en="This website brings together my learning journey, practical projects and experiences, and will continue to grow.">این وب‌سایت مجموعه‌ای از مسیر یادگیری، پروژه‌های کاربردی و تجربه‌های من است؛ و به‌مرور کامل‌تر خواهد شد.</p></div></div></section>
-<section class="section tinted" id="skills"><div class="wrap"><small>02 / TOOLKIT</small><h2 data-fa-html="جعبه‌ابزار <em>فنی</em>" data-en-html="My <em>toolkit</em>">جعبه‌ابزار <em>فنی</em></h2><div class="skills">
-  <article>Py <b>Python</b><small data-fa="برنامه‌نویسی و توسعه ابزار" data-en="Programming & tool development">برنامه‌نویسی و توسعه ابزار</small></article>
-  <article>Qt <b>PySide6 / Qt</b><small data-fa="برنامه‌های دسکتاپ" data-en="Desktop applications">برنامه‌های دسکتاپ</small></article>
-  <article>◎ <b>OpenCV</b><small data-fa="پردازش تصویر و بینایی ماشین" data-en="Image processing & computer vision">پردازش تصویر و بینایی ماشین</small></article>
-  <article>▤ <b>SQLite / MySQL</b><small data-fa="کار با پایگاه داده" data-en="Database fundamentals">کار با پایگاه داده</small></article>
-  <article>JS <b>HTML / CSS / JavaScript</b><small data-fa="ساخت رابط‌های وب" data-en="Web interfaces">ساخت رابط‌های وب</small></article>
-  <article>Git <b>Git & GitHub</b><small data-fa="مدیریت نسخه و انتشار پروژه" data-en="Version control & publishing">مدیریت نسخه و انتشار پروژه</small></article>
-</div></div></section>
-<section class="wrap section" id="projects"><small>03 / SELECTED WORK</small><h2 data-fa-html="از ایده تا <em>اجرا</em>" data-en-html="From idea to <em>execution</em>">از ایده تا <em>اجرا</em></h2>
-  <div class="filters"><button data-filter="all" class="active" data-fa="همه" data-en="All">همه</button><button data-filter="desktop" data-fa="نرم‌افزار دسکتاپ" data-en="Desktop">نرم‌افزار دسکتاپ</button><button data-filter="ai" data-fa="هوش مصنوعی" data-en="AI">هوش مصنوعی</button><button data-filter="web" data-fa="وب" data-en="Web">وب</button></div>
-  <div class="cards">
-    <article class="project-card" data-type="desktop"><div class="cover green">Green<span>OIL</span><small>INVENTORY MANAGEMENT</small></div><small>PYTHON · PYSIDE6</small><h3 data-fa="Green Oil Stock" data-en="Green Oil Stock">Green Oil Stock</h3><p data-fa="نرم‌افزار دسکتاپ مدیریت موجودی و ثبت فروش فروشگاه روغن موتور؛ با تمرکز بر کاربری ساده و اجرای آفلاین." data-en="An offline desktop application for motor-oil shop inventory and sales tracking, designed for a simple workflow.">نرم‌افزار دسکتاپ مدیریت موجودی و ثبت فروش فروشگاه روغن موتور؛ با تمرکز بر کاربری ساده و اجرای آفلاین.</p><label>Python · PySide6 · SQLite</label><a class="project-link" href="https://github.com/rezafaryabi" target="_blank" rel="noopener" data-fa="مشاهده پروژه‌ها در GitHub ↗" data-en="Explore projects on GitHub ↗">مشاهده پروژه‌ها در GitHub ↗</a></article>
-    <article class="project-card" data-type="desktop"><div class="cover vision">Green<span>Sky</span><small>WEATHER APPLICATION</small></div><small>PYTHON · WEATHER</small><h3 data-fa="GreenSky Iran" data-en="GreenSky Iran">GreenSky Iran</h3><p data-fa="اپلیکیشن هواشناسی با رابط فارسی، انتخاب شهرهای ایران و نمایش پیش‌بینی روزانه و هفتگی." data-en="A Persian weather application featuring Iranian city selection and daily and weekly forecasts.">اپلیکیشن هواشناسی با رابط فارسی، انتخاب شهرهای ایران و نمایش پیش‌بینی روزانه و هفتگی.</p><label>Python · PySide6</label><a class="project-link" href="https://github.com/rezafaryabi" target="_blank" rel="noopener" data-fa="مشاهده پروژه‌ها در GitHub ↗" data-en="Explore projects on GitHub ↗">مشاهده پروژه‌ها در GitHub ↗</a></article>
-    <article class="project-card" data-type="ai"><div class="cover">ECG<span> / AI</span><small>BIOMEDICAL SIGNAL SEARCH</small></div><small>PYTHON · SCIENTIFIC COMPUTING</small><h3>Identification with ECG</h3><p data-fa="ابزار جست‌وجو و شناسایی داده‌های هدف در فایل‌های MAT مرتبط با سیگنال ECG." data-en="A utility for searching and identifying target values in MAT files related to ECG signals.">ابزار جست‌وجو و شناسایی داده‌های هدف در فایل‌های MAT مرتبط با سیگنال ECG.</p><label>Python · SciPy · Tkinter</label><a class="project-link" href="https://github.com/rezafaryabi" target="_blank" rel="noopener" data-fa="مشاهده پروژه‌ها در GitHub ↗" data-en="Explore projects on GitHub ↗">مشاهده پروژه‌ها در GitHub ↗</a></article>
-  </div><p class="note muted" data-fa="برای دیدن مخازن و نسخه‌های منتشرشده، پروفایل GitHub را بررسی کنید." data-en="Visit the GitHub profile for repositories and published releases.">برای دیدن مخازن و نسخه‌های منتشرشده، پروفایل GitHub را بررسی کنید.</p>
-</section>
-<section class="section tinted" id="journey"><div class="wrap"><small>04 / THE JOURNEY</small><h2 data-fa-html="رزومه و <em>مسیر حرفه‌ای</em>" data-en-html="Resume & <em>journey</em>">رزومه و <em>مسیر حرفه‌ای</em></h2><div class="timeline"><p><b data-fa="توسعه نرم‌افزار با Python" data-en="Python software development">توسعه نرم‌افزار با Python</b><br><span data-fa="ساخت و توسعه پروژه‌های کاربردی دسکتاپ، ابزارهای داده‌محور و رابط‌های کاربری." data-en="Building practical desktop applications, data-oriented utilities and user interfaces.">ساخت و توسعه پروژه‌های کاربردی دسکتاپ، ابزارهای داده‌محور و رابط‌های کاربری.</span></p><p><b data-fa="پردازش تصویر و بینایی ماشین" data-en="Image processing & computer vision">پردازش تصویر و بینایی ماشین</b><br><span data-fa="تجربه کار با OpenCV و ابزارهای مرتبط در پروژه‌های پردازش تصویر." data-en="Experience with OpenCV and related tools in image-processing projects.">تجربه کار با OpenCV و ابزارهای مرتبط در پروژه‌های پردازش تصویر.</span></p><p><b data-fa="تحصیلات" data-en="Education">تحصیلات</b><br><span data-fa="اطلاعات تکمیلی سوابق تحصیلی و شغلی به‌زودی اضافه می‌شود." data-en="Further education and work-history details will be added soon.">اطلاعات تکمیلی سوابق تحصیلی و شغلی به‌زودی اضافه می‌شود.</span></p></div><button class="btn" id="print-cv" data-fa="چاپ / ذخیره رزومه به PDF" data-en="Print / Save CV as PDF">چاپ / ذخیره رزومه به PDF</button></div></section>
-<section class="wrap section" id="blog"><small>05 / JOURNAL</small><h2 data-fa-html="نوشته‌ها و <em>آموخته‌ها</em>" data-en-html="Articles & <em>insights</em>">نوشته‌ها و <em>آموخته‌ها</em></h2><p class="muted" data-fa="مقاله‌ها و یادداشت‌های فنی به‌زودی در این بخش منتشر خواهند شد." data-en="Technical articles and notes will be published here soon.">مقاله‌ها و یادداشت‌های فنی به‌زودی در این بخش منتشر خواهند شد.</p></section>
-<section class="wrap section" id="contact"><div class="contact"><div><small>06 / GET IN TOUCH</small><h2 data-fa-html="ایده‌ای داری؟<br><em>با هم بسازیمش.</em>" data-en-html="Have an idea?<br><em>Let’s build it.</em>">ایده‌ای داری؟<br><em>با هم بسازیمش.</em></h2><p data-fa="برای همکاری، پیشنهاد پروژه یا گفت‌وگوی تخصصی از طریق GitHub با من در ارتباط باش." data-en="For collaboration, project proposals or technical discussions, reach out through GitHub.">برای همکاری، پیشنهاد پروژه یا گفت‌وگوی تخصصی از طریق GitHub با من در ارتباط باش.</p><a href="https://github.com/rezafaryabi" target="_blank" rel="noopener">github.com/rezafaryabi ↗</a></div>
-  <div><p data-fa="این نسخه روی GitHub Pages به‌صورت استاتیک اجرا می‌شود؛ بنابراین فرم تماسِ متصل به دیتابیس در آن فعال نیست. برای ارسال پیام، از پروفایل GitHub استفاده کنید." data-en="This GitHub Pages edition is static, so database-backed contact forms are not available. Please use the GitHub profile to get in touch.">این نسخه روی GitHub Pages به‌صورت استاتیک اجرا می‌شود؛ بنابراین فرم تماسِ متصل به دیتابیس در آن فعال نیست. برای ارسال پیام، از پروفایل GitHub استفاده کنید.</p><a class="btn" href="https://github.com/rezafaryabi" target="_blank" rel="noopener" data-fa="رفتن به GitHub ↗" data-en="Visit GitHub ↗">رفتن به GitHub ↗</a></div>
-</div></section>
-</main>
-<footer class="wrap"><b>MacTavish</b><span>© <span id="year"></span> Reza Faryabi</span><a href="https://github.com/rezafaryabi" target="_blank" rel="noopener">GitHub</a><a href="#home" data-fa="بازگشت به بالا ↑" data-en="Back to top ↑">بازگشت به بالا ↑</a></footer>
-<script src="assets/app.js"></script>
-</body></html>
+  <header class="site-header">
+   <a aria-label="MacTavish home" class="brand" href="#home">
+    <span class="brand-mark">
+     M
+    </span>
+    <span>
+     Mac
+     <span class="green">
+      Tavish
+     </span>
+     <small>
+      PERSONAL PORTFOLIO
+     </small>
+    </span>
+   </a>
+   <button aria-expanded="false" aria-label="باز کردن منو" class="icon-button menu-toggle" id="menu-toggle">
+    ☰
+   </button>
+   <nav id="nav">
+    <a data-en="About" data-fa="درباره من" href="#about">
+     درباره من
+    </a>
+    <a data-en="Skills" data-fa="مهارت&zwnj;ها" href="#skills">
+     مهارت&zwnj;ها
+    </a>
+    <a data-en="Projects" data-fa="پروژه&zwnj;ها" href="#projects">
+     پروژه&zwnj;ها
+    </a>
+    <a data-en="Journey" data-fa="مسیر من" href="#journey">
+     مسیر من
+    </a>
+    <a data-en="Contact" data-fa="ارتباط" href="#contact">
+     ارتباط
+    </a>
+   </nav>
+   <div class="header-actions">
+    <button aria-label="Change language" class="icon-button" id="language">
+     EN
+    </button>
+    <button aria-label="Change color theme" class="icon-button" id="theme">
+     ☾
+    </button>
+   </div>
+  </header>
+  <main id="home">
+   <section class="hero container">
+    <div class="hero-copy">
+     <div class="availability">
+      <i>
+      </i>
+      <span data-en="Working on ideas and making them better" data-fa="این روزها مشغول ساختن و بهتر کردن پروژه&zwnj;هام">
+       در حال ساختن ایده&zwnj;های تازه
+      </span>
+     </div>
+     <p class="intro" data-en="Hey, I&rsquo;m Reza Faryabi" data-fa="سلام! من رضا فاریابی&zwnj;ام">
+      سلام! من رضا فاریابی&zwnj;ام
+     </p>
+     <h1 data-en-html="I turn ideas into&lt;br&gt;&lt;em&gt;real things&lt;/em&gt;&lt;br&gt;with code." data-fa-html="ایده&zwnj;ها رو با کدنویسی به&lt;br&gt;&lt;em&gt;چیزهای واقعی&lt;/em&gt; تبدیل می&zwnj;کنم.">
+      کد می&zwnj;نویسم؛
+      <br/>
+      ایده&zwnj;ها را به
+      <em>
+       راه&zwnj;حل
+      </em>
+      <br/>
+      تبدیل می&zwnj;کنم.
+     </h1>
+     <p class="hero-description" data-en="I spend most of my time working with Python and building things that make real tasks easier &mdash; from desktop apps and automation to computer-vision projects. Here&rsquo;s a look at what I&rsquo;ve been making and learning." data-fa="بیشتر وقتم رو با Python می&zwnj;گذرونم و از ساخت برنامه&zwnj;هایی خوشم میاد که یه کار واقعی رو ساده&zwnj;تر می&zwnj;کنن؛ از ابزارهای دسکتاپ و اتوماسیون گرفته تا پروژه&zwnj;های بینایی ماشین. اینجا می&zwnj;تونی کارهایی رو که ساختم و چیزهایی رو که یاد می&zwnj;گیرم ببینی.">
+      توسعه&zwnj;دهنده Python با علاقه به ساخت نرم&zwnj;افزارهای کاربردی، رابط&zwnj;های کاربری، اتوماسیون و بینایی ماشین. اینجا بخشی از مسیر و پروژه&zwnj;های من را می&zwnj;بینید.
+     </p>
+     <div class="hero-actions">
+      <a class="button primary" data-en="See my projects" data-fa="بریم سراغ پروژه&zwnj;ها" href="#projects">
+       دیدن پروژه&zwnj;ها
+       <span>
+        &swarrow;
+       </span>
+      </a>
+      <a class="button secondary" data-en="Say hello" data-fa="یه گپ بزنیم" href="#contact">
+       ارتباط با من
+      </a>
+     </div>
+     <div class="hero-meta">
+      <a href="https://github.com/rezafaryabi" rel="noopener noreferrer" target="_blank">
+       GitHub &nearrow;
+      </a>
+      <span>
+       IRAN
+      </span>
+      <span>
+       PYTHON DEVELOPER
+      </span>
+     </div>
+    </div>
+    <div class="hero-visual">
+     <div class="visual-orbit orbit-one">
+     </div>
+     <div class="visual-orbit orbit-two">
+     </div>
+     <div class="portrait-frame">
+      <img alt="تصویر رضا فاریابی" src="assets/images/reza-faryabi.jpg"/>
+     </div>
+     <div class="visual-grid">
+     </div>
+    </div>
+   </section>
+   <div class="ticker" aria-label="Technologies and areas of expertise">
+     <div class="ticker-track">
+      <div class="ticker-group">
+       <span class="ticker-item">PYTHON DEVELOPMENT</span><i aria-hidden="true"></i>
+       <span class="ticker-item">SOFTWARE ENGINEERING</span><i aria-hidden="true"></i>
+       <span class="ticker-item">ARTIFICIAL INTELLIGENCE</span><i aria-hidden="true"></i>
+       <span class="ticker-item">COMPUTER VISION</span><i aria-hidden="true"></i>
+       <span class="ticker-item">DESKTOP APPLICATIONS</span><i aria-hidden="true"></i>
+       <span class="ticker-item">AUTOMATION</span><i aria-hidden="true"></i>
+       <span class="ticker-item">OPENCV &amp; PYSIDE6</span><i aria-hidden="true"></i>
+       <span class="ticker-item">CCTV &amp; NETWORKING</span><i aria-hidden="true"></i>
+       <span class="ticker-item">CREATIVE TECHNOLOGY</span><i aria-hidden="true"></i>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+       <span class="ticker-item">PYTHON DEVELOPMENT</span><i></i>
+       <span class="ticker-item">SOFTWARE ENGINEERING</span><i></i>
+       <span class="ticker-item">ARTIFICIAL INTELLIGENCE</span><i></i>
+       <span class="ticker-item">COMPUTER VISION</span><i></i>
+       <span class="ticker-item">DESKTOP APPLICATIONS</span><i></i>
+       <span class="ticker-item">AUTOMATION</span><i></i>
+       <span class="ticker-item">OPENCV &amp; PYSIDE6</span><i></i>
+       <span class="ticker-item">CCTV &amp; NETWORKING</span><i></i>
+       <span class="ticker-item">CREATIVE TECHNOLOGY</span><i></i>
+      </div>
+     </div>
+    </div>
+    <section class="section container" id="about">
+    <div class="section-heading">
+     <span class="eyebrow">
+      01 / ABOUT
+     </span>
+     <span class="heading-line">
+     </span>
+    </div>
+    <div class="about-grid">
+     <h2 data-en-html="Always learning.&lt;br&gt;Always &lt;em&gt;building.&lt;/em&gt;" data-fa-html="همیشه چیزی برای&lt;br&gt;&lt;em&gt;یاد گرفتن و ساختن&lt;/em&gt; هست.">
+      علاقه&zwnj;مند به یادگیری،
+      <br/>
+      متعهد به
+      <em>
+       ساختن.
+      </em>
+     </h2>
+     <div class="about-copy">
+      <p data-en="I’m Reza Faryabi, 26, based in Urmia. Programming is more than writing code for me — I love turning an idea into something real and useful. I’m into gaming (especially Call of Duty and shooter games), cars, building and fixing things, and hands-on tech: computers, networking, CCTV systems, radio equipment and antennas. If it involves making something, figuring out how it works or taking on a new technical challenge, I’m probably interested." data-fa="من رضا هستم؛ برنامه&zwnj;نویسی رو با این انگیزه دنبال می&zwnj;کنم که ایده&zwnj;ها فقط روی کاغذ نمونن. دوست دارم مسئله رو پیدا کنم، براش راه&zwnj;حل بسازم و قدم&zwnj;به&zwnj;قدم بهترش کنم. بیشتر پروژه&zwnj;هام با Python، برنامه&zwnj;های دسکتاپ، داده و بینایی ماشین سر و کار دارن.">
+       من رضا فاریابی‌ام؛ ۲۶ سالمه و ساکن ارومیه‌ام. برنامه‌نویسی برای من فقط نوشتن کد نیست؛ عاشق اینم که یه ایده توی ذهنم رو تبدیل به چیزی واقعی و کاربردی کنم. از ساختن و سرهم‌کردن چیزهای مختلف، کارهای فنی، کامپیوتر و شبکه گرفته تا دوربین مداربسته و تجهیزات رادیویی و آنتن، همه برام جذابن. به ماشین‌ها علاقه دارم و وقتی پای بازی وسط باشه، کالاف دیوتی و بازی‌های شوتر انتخاب همیشگی منن. خلاصه هر چیزی که بشه باهاش چیزی ساخت، یاد گرفت یا یه چالش تازه حل کرد، منو سر ذوق میاره.
+      </p>
+      <p data-en="This is where I share the things I build, the ideas I’m exploring and what I learn along the way." data-fa="این سایت جاییه برای اینکه پروژه&zwnj;هام رو یک&zwnj;جا نشون بدم، از تجربه&zwnj;هام بگم و چیزهایی رو که در این مسیر یاد می&zwnj;گیرم باهات به اشتراک بذارم.">
+       اینجا قراره پروژه‌هایی رو ببینی که ساختم یا دارم براشون برنامه می‌ریزم؛ از ایده‌های نرم‌افزاری گرفته تا تجربه‌های فنی و چیزهایی که در مسیر یاد می‌گیرم.
+      </p>
+      <a class="text-link" href="https://github.com/rezafaryabi" rel="noopener noreferrer" target="_blank">
+       github.com/rezafaryabi &nearrow;
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="section skills-section" id="skills">
+    <div class="container">
+     <div class="section-heading">
+      <span class="eyebrow">
+       02 / SKILLS & TOOLS
+      </span>
+      <span class="heading-line">
+      </span>
+     </div>
+     <div class="section-title-row">
+      <h2 data-en-html="Skills and tools I use&lt;br&gt;&lt;em&gt;to build things.&lt;/em&gt;" data-fa-html="مهارت‌ها و تجربه‌های فنی&lt;br&gt;&lt;em&gt;من.&lt;/em&gt;">
+       ابزارهایی که با آن&zwnj;ها
+       <br/>
+       <em>
+        می&zwnj;سازم.
+       </em>
+      </h2>
+      <p data-en="The tools I&rsquo;ve used in my projects &mdash; and am still getting better at." data-fa="ابزارهایی که تا امروز توی پروژه&zwnj;هام باهاشون کار کردم و هنوز دارم بیشتر یاد می&zwnj;گیرمشون.">
+       چیزهایی که باهاشون کار می‌کنم و هر روز سعی می‌کنم بهتر و حرفه‌ای‌تر یادشون بگیرم.
+      </p>
+     </div>
+     <div class="skill-grid">
+      <article class="skill-card">
+       <span class="skill-icon">
+        Py
+       </span>
+       <div>
+        <h3>
+         Python
+        </h3>
+        <p data-en="Programming &amp; utilities" data-fa="برنامه&zwnj;نویسی و توسعه ابزار">
+         برنامه&zwnj;نویسی و توسعه ابزار
+        </p>
+       </div>
+       <span class="skill-index">
+        01
+       </span>
+      </article>
+      <article class="skill-card">
+       <span class="skill-icon">
+        Qt
+       </span>
+       <div>
+        <h3>
+         PySide6 / Qt
+        </h3>
+        <p data-en="Desktop applications" data-fa="ساخت برنامه&zwnj;های دسکتاپ">
+         ساخت برنامه&zwnj;های دسکتاپ
+        </p>
+       </div>
+       <span class="skill-index">
+        02
+       </span>
+      </article>
+      <article class="skill-card">
+       <span class="skill-icon">
+        ◎
+       </span>
+       <div>
+        <h3>
+         OpenCV
+        </h3>
+        <p data-en="Image processing &amp; computer vision" data-fa="پردازش تصویر و بینایی ماشین">
+         پردازش تصویر و بینایی ماشین
+        </p>
+       </div>
+       <span class="skill-index">
+        03
+       </span>
+      </article>
+      <article class="skill-card">
+       <span class="skill-icon">
+        DB
+       </span>
+       <div>
+        <h3>
+         SQLite / MySQL
+        </h3>
+        <p data-en="Database fundamentals" data-fa="مفاهیم و کار با پایگاه داده">
+         مفاهیم و کار با پایگاه داده
+        </p>
+       </div>
+       <span class="skill-index">
+        04
+       </span>
+      </article>
+      <article class="skill-card">
+       <span class="skill-icon">
+        WEB
+       </span>
+       <div>
+        <h3>
+         HTML / CSS / JS
+        </h3>
+        <p data-en="Web interfaces" data-fa="ساخت رابط&zwnj;های وب">
+         ساخت رابط&zwnj;های وب
+        </p>
+       </div>
+       <span class="skill-index">
+        05
+       </span>
+      </article>
+      <article class="skill-card">
+       <span class="skill-icon">
+        Git
+       </span>
+       <div>
+        <h3>
+         Git &amp; GitHub
+        </h3>
+        <p data-en="Version control &amp; publishing" data-fa="مدیریت نسخه و انتشار">
+         مدیریت نسخه و انتشار
+        </p>
+       </div>
+       <span class="skill-index">
+        06
+       </span>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="section container" id="projects">
+    <div class="section-heading">
+     <span class="eyebrow">
+      03 / SELECTED WORK
+     </span>
+     <span class="heading-line">
+     </span>
+    </div>
+    <div class="section-title-row">
+     <h2 data-en-html="Selected work.&lt;br&gt;&lt;em&gt;Real problem-solving.&lt;/em&gt;" data-fa-html="پروژه&zwnj;هایی از جنس&lt;br&gt;&lt;em&gt;حل مسئله.&lt;/em&gt;">
+      پروژه&zwnj;هایی از جنس
+      <br/>
+      <em>
+       حل مسئله.
+      </em>
+     </h2>
+     <p data-en="Here are a few projects I&rsquo;ve spent time building. Some are still being improved, and I share public code and releases on GitHub." data-fa="این&zwnj;ها چندتا از پروژه&zwnj;هایی&zwnj;ان که روشون وقت گذاشتم و ساختمشون. بعضی&zwnj;هاشون هنوز در حال تکمیل&zwnj;ان؛ کدها و نسخه&zwnj;های عمومی رو هم توی GitHub منتشر می&zwnj;کنم.">
+      نمونه&zwnj;هایی از ابزارها و برنامه&zwnj;هایی که طراحی و توسعه داده&zwnj;ام. برای مشاهده کدها، پروفایل GitHub در دسترس است.
+     </p>
+    </div>
+    <div class="project-toolbar">
+     <div aria-label="Project filters" class="filters" role="group">
+      <button class="filter active" data-en="All projects" data-fa="همه پروژه&zwnj;ها" data-filter="all">
+       همه پروژه&zwnj;ها
+      </button>
+      <button class="filter" data-en="Desktop" data-fa="دسکتاپ" data-filter="desktop">
+       دسکتاپ
+      </button>
+      <button class="filter" data-en="Data &amp; Vision" data-fa="داده و بینایی ماشین" data-filter="vision">
+       داده و بینایی ماشین
+      </button>
+     </div>
+     <span class="project-count" id="project-count">
+      06 PROJECTS
+     </span>
+    </div>
+    <div class="project-grid">
+     <article class="project-card" data-type="desktop">
+      <div class="project-art project-image-art"><img src="assets/images/green-oil.jpg" alt="Green Oil Stock software preview" loading="lazy"/></div>
+      <div class="project-content">
+       <div class="project-meta">
+        <span>
+         PYTHON &middot; PYSIDE6
+        </span>
+        <span>
+         01
+        </span>
+       </div>
+       <h3>
+        Green Oil Stock
+       </h3>
+       <p data-en="A desktop app for tracking sales and stock in a motor-oil shop, built to make everyday work simpler and keep working offline." data-fa="یه برنامه دسکتاپ برای ثبت فروش و مدیریت موجودی فروشگاه روغن موتور؛ طوری طراحی شده که کارهای روزمره سریع&zwnj;تر و مرتب&zwnj;تر انجام بشن و بدون اینترنت هم کار کنه.">
+        یه برنامه دسکتاپ برای ثبت فروش و مدیریت موجودی فروشگاه روغن موتور؛ ساده، سریع و قابل استفاده بدون اینترنت.
+       </p>
+       <div class="tech-tags">
+        <span>
+         Python
+        </span>
+        <span>
+         PySide6
+        </span>
+        <span>
+         SQLite
+        </span>
+       </div>
+       <button class="project-detail" data-en="Project details" data-fa="درباره پروژه" data-project="oil">
+        درباره پروژه
+        <span>
+         &nearrow;
+        </span>
+       </button>
+      </div>
+     </article>
+     <article class="project-card" data-type="desktop">
+      <div class="project-art project-image-art"><img src="assets/images/greensky.jpg" alt="GreenSky Iran software preview" loading="lazy"/></div>
+      <div class="project-content">
+       <div class="project-meta">
+        <span>
+         PYTHON &middot; PYSIDE6
+        </span>
+        <span>
+         02
+        </span>
+       </div>
+       <h3>
+        GreenSky Iran
+       </h3>
+       <p data-en="A Persian weather app where you can choose cities across Iran and check today&rsquo;s weather and the days ahead." data-fa="یه اپ هواشناسی فارسی که می&zwnj;تونی شهرهای ایران رو انتخاب کنی و وضعیت امروز و پیش&zwnj;بینی روزهای آینده رو ببینی.">
+        یه اپ هواشناسی فارسی برای انتخاب شهرهای ایران و دیدن وضعیت هوا و پیش&zwnj;بینی روزهای آینده.
+       </p>
+       <div class="tech-tags">
+        <span>
+         Python
+        </span>
+        <span>
+         PySide6
+        </span>
+        <span>
+         Weather
+        </span>
+       </div>
+       <button class="project-detail" data-en="Project details" data-fa="درباره پروژه" data-project="sky">
+        درباره پروژه
+        <span>
+         &nearrow;
+        </span>
+       </button>
+      </div>
+     </article>
+     <article class="project-card" data-type="vision">
+      <div class="project-art project-image-art"><img src="assets/images/ecg.jpg" alt="Identification with ECG software preview" loading="lazy"/></div>
+      <div class="project-content">
+       <div class="project-meta">
+        <span>
+         PYTHON &middot; SCIPY
+        </span>
+        <span>
+         03
+        </span>
+       </div>
+       <h3>
+        Identification with ECG
+       </h3>
+       <p data-en="A Python tool for finding a target value across MAT files related to ECG signals, using SciPy to read the data and Tkinter for the interface." data-fa="یه ابزار پایتونی برای پیدا کردن مقدار موردنظر بین فایل&zwnj;های MAT مربوط به سیگنال ECG؛ با کمک SciPy برای خواندن داده&zwnj;ها و Tkinter برای رابط برنامه.">
+        یه ابزار پایتونی برای پیدا کردن مقدار دلخواه بین فایل&zwnj;های MAT مربوط به سیگنال ECG.
+       </p>
+       <div class="tech-tags">
+        <span>
+         Python
+        </span>
+        <span>
+         SciPy
+        </span>
+        <span>
+         Tkinter
+        </span>
+       </div>
+       <button class="project-detail" data-en="Project details" data-fa="درباره پروژه" data-project="ecg">
+        درباره پروژه
+        <span>
+         &nearrow;
+        </span>
+       </button>
+      </div>
+     </article>
+     <article class="project-card planned-card" data-type="desktop">
+      <div class="project-art project-image-art"><img src="assets/images/greenball.jpg" alt="GreenBall football results app concept" loading="lazy"/></div>
+      <div class="project-content"><div class="project-meta"><span>PYTHON · DESKTOP APP</span><span>04</span></div><h3>GreenBall</h3>
+       <p data-en="A planned app for viewing football match results and keeping scores easy to follow in one place." data-fa="ایده یک برنامه برای مشاهده نتایج مسابقات فوتبال؛ تا نتیجه بازی‌های موردعلاقه‌ات رو راحت و یک‌جا دنبال کنی.">ایده یک برنامه برای مشاهده نتایج مسابقات فوتبال؛ تا نتیجه بازی‌های موردعلاقه‌ات رو راحت و یک‌جا دنبال کنی.</p>
+       <div class="tech-tags"><span>Python</span><span>Football</span><span>Desktop App</span></div><button class="project-detail" data-en="Project details" data-fa="درباره پروژه" data-project="greenball">درباره پروژه <span>&nearrow;</span></button></div>
+     </article>
+     <article class="project-card planned-card" data-type="desktop">
+      <div class="project-art project-image-art"><img src="assets/images/green-factor.jpg" alt="Green Factor invoice calculator app concept" loading="lazy"/></div>
+      <div class="project-content"><div class="project-meta"><span>PYTHON · DESKTOP APP</span><span>05</span></div><h3>Green Factor</h3>
+       <p data-en="A simple invoice and purchase calculator: add items and quantities, then get the total amount instantly." data-fa="یک فاکتورساز ساده برای وارد کردن اقلام خرید و تعدادشان و محاسبه سریع جمع کل؛ مرتب و بی‌دردسر.">یک فاکتورساز ساده برای وارد کردن اقلام خرید و تعدادشان و محاسبه سریع جمع کل؛ مرتب و بی‌دردسر.</p>
+       <div class="tech-tags"><span>Python</span><span>Calculator</span><span>Desktop App</span></div><button class="project-detail" data-en="Project details" data-fa="درباره پروژه" data-project="greenfactor">درباره پروژه <span>&nearrow;</span></button></div>
+     </article>
+     <article class="project-card planned-card" data-type="desktop">
+      <div class="project-art project-image-art"><img src="assets/images/greenpass.jpg" alt="GreenPass password manager app concept" loading="lazy"/></div>
+      <div class="project-content"><div class="project-meta"><span>PYTHON · DESKTOP APP</span><span>06</span></div><h3>GreenPass</h3>
+       <p data-en="A password manager concept for securely organizing and storing a user’s login details in one place." data-fa="مدیریت رمزهای عبور در یک محیط یکپارچه؛ ایده‌ای برای نگهداری منظم اطلاعات ورود با تمرکز جدی روی امنیت و حریم خصوصی.">مدیریت رمزهای عبور در یک محیط یکپارچه؛ ایده‌ای برای نگهداری منظم اطلاعات ورود با تمرکز جدی روی امنیت و حریم خصوصی.</p>
+       <div class="tech-tags"><span>Python</span><span>Security</span><span>Desktop App</span></div><button class="project-detail" data-en="Project details" data-fa="درباره پروژه" data-project="greenpass">درباره پروژه <span>&nearrow;</span></button></div>
+     </article>
+    </div>
+    <p class="projects-footnote" data-en="I&rsquo;ll add each project&rsquo;s repository link here as soon as it&rsquo;s ready to be public." data-fa="به&zwnj;محض اینکه مخزن هر پروژه آماده انتشار عمومی بشه، لینکش رو همین&zwnj;جا می&zwnj;ذارم.">
+     لینک مخزن اختصاصی هر پروژه پس از انتشار عمومی آن به همین بخش اضافه می&zwnj;شود.
+    </p>
+   </section>
+   <section class="section journey-section" id="journey">
+    <div class="container">
+     <div class="section-heading">
+      <span class="eyebrow">
+       04 / THE JOURNEY
+      </span>
+      <span class="heading-line">
+      </span>
+     </div>
+     <div class="journey-grid">
+      <div>
+       <h2 data-en-html="Technology, creativity &lt;em&gt;innovation.&lt;/em&gt;" data-fa-html="در مسیر فناوری و &lt;em&gt;نوآوری.&lt;/em&gt;">
+        در مسیر فناوری و
+        <br/>
+        <em>
+         نوآوری.
+        </em>
+       </h2>
+              <p class="journey-intro" data-en="I’m a software engineering master’s student with hands-on experience installing and setting up CCTV, networks and security equipment such as alarms and retail gates. I’m always looking for fresh ideas to build new things, and I love technology and tools powered by artificial intelligence." data-fa="دانشجوی کارشناسی ارشد نرم‌افزارم؛ در کنار برنامه‌نویسی، نصب و راه‌اندازی دوربین‌های مداربسته، شبکه و تجهیزات حفاظتی مثل دزدگیر و گیت فروشگاهی رو انجام می‌دم. همیشه دنبال ایده‌های تازه برای ساخت چیزهای جدیدم و عاشق تکنولوژی و ابزارهای مرتبط با هوش مصنوعی‌ام.">
+        دانشجوی کارشناسی ارشد نرم‌افزارم؛ در کنار برنامه‌نویسی، نصب و راه‌اندازی دوربین‌های مداربسته، شبکه و تجهیزات حفاظتی مثل دزدگیر و گیت فروشگاهی رو انجام می‌دم. همیشه دنبال ایده‌های تازه برای ساخت چیزهای جدیدم و عاشق تکنولوژی و ابزارهای مرتبط با هوش مصنوعی‌ام.
+       </p>
+       <button class="button secondary print-button" data-en="Print / save this CV as PDF" data-fa="چاپ / ذخیره این رزومه به PDF" id="print-cv">
+        چاپ / ذخیره این رزومه به PDF
+       </button>
+      </div>
+      <div class="journey-showcase">
+       <div class="journey-gallery">
+        <figure><img src="assets/images/ai-technology.jpg" alt="Artificial intelligence and neural network technology" loading="lazy"/><figcaption>AI &amp; MACHINE LEARNING</figcaption></figure>
+        <figure><img src="assets/images/ai-development.jpg" alt="AI-assisted software development" loading="lazy"/><figcaption>AI-POWERED DEVELOPMENT</figcaption></figure>
+        <figure><img src="assets/images/computer-vision.jpg" alt="Computer vision and intelligent security systems" loading="lazy"/><figcaption>COMPUTER VISION</figcaption></figure>
+       </div>
+       <div class="journey-list">
+       <article>
+        <span class="journey-number">
+         01
+        </span>
+        <div>
+         <small>
+          PYTHON DEVELOPMENT
+         </small>
+         <h3 data-en="Software development" data-fa="توسعه نرم&zwnj;افزار">
+          توسعه نرم&zwnj;افزار
+         </h3>
+         <p data-en="Building desktop tools with Python and PySide6, from the first idea to something usable." data-fa="ساخت ابزارها و برنامه&zwnj;های دسکتاپ با Python و PySide6؛ از ایده اولیه تا نسخه قابل استفاده.">
+          طراحی و پیاده&zwnj;سازی ابزارهای کاربردی و برنامه&zwnj;های دسکتاپ با Python و PySide6.
+         </p>
+        </div>
+       </article>
+       <article>
+        <span class="journey-number">
+         02
+        </span>
+        <div>
+         <small>
+          COMPUTER VISION
+         </small>
+         <h3 data-en="Image processing &amp; computer vision" data-fa="پردازش تصویر و بینایی ماشین">
+          پردازش تصویر و بینایی ماشین
+         </h3>
+         <p data-en="Exploring image-processing and detection ideas with OpenCV." data-fa="آزمایش و پیاده&zwnj;سازی ایده&zwnj;های مربوط به پردازش تصویر و تشخیص با OpenCV.">
+          کار با OpenCV و ابزارهای مرتبط در پروژه&zwnj;های تشخیص و پردازش تصویر.
+         </p>
+        </div>
+       </article>
+       <article>
+        <span class="journey-number">
+         03
+        </span>
+        <div>
+         <small>
+          CONTINUOUS LEARNING
+         </small>
+         <h3 data-en="Continuous learning" data-fa="یادگیری و توسعه مستمر">
+          یادگیری و توسعه مستمر
+         </h3>
+         <p data-en="Learning by building projects, trying different approaches and exploring technical resources." data-fa="یاد گرفتن با انجام پروژه، امتحان کردن راه&zwnj;های مختلف و سر زدن به منابع فنی.">
+          گسترش مهارت&zwnj;ها از طریق ساخت پروژه، آزمایش ایده&zwnj;ها و مطالعه منابع فنی.
+         </p>
+        </div>
+       </article>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section container contact-section" id="contact">
+    <div class="contact-panel">
+     <div class="contact-copy">
+      <span class="eyebrow">
+       05 / GET IN TOUCH
+      </span>
+      <h2 data-en-html="Got an idea?&lt;br&gt;&lt;em&gt;Let&rsquo;s talk.&lt;/em&gt;" data-fa-html="یه ایده یا پیشنهاد داری؟&lt;br&gt;&lt;em&gt;خوشحال می&zwnj;شم صحبت کنیم.&lt;/em&gt;">
+       برای ساختن چیزهای
+       <br/>
+       <em>
+        خوب، گفتگو کنیم.
+       </em>
+      </h2>
+      <p data-en="Have a project idea, a collaboration in mind or just want to talk code? Pick your preferred way to connect below." data-fa="اگه ایده‌ای برای همکاری داری، پیشنهادی به ذهنت رسیده یا فقط دوست داری درباره برنامه‌نویسی گپ بزنیم، از راه‌های ارتباطی پایین صفحه بهم پیام بده.">
+       اگه ایده&zwnj;ای برای همکاری داری، پیشنهادی به ذهنت رسیده یا دوست داری درباره کدنویسی گپ بزنیم، از GitHub بهم پیام بده.
+      </p>
+      <a class="button light-button" href="https://github.com/rezafaryabi" rel="noopener noreferrer" target="_blank">
+       GitHub
+       <span>
+        &nearrow;
+       </span>
+      </a>
+     </div>
+     <div class="contact-aside">
+      <span class="contact-orb">
+       M
+      </span>
+      <small>
+       LET'S CONNECT
+      </small>
+      <a href="https://github.com/rezafaryabi" rel="noopener noreferrer" target="_blank">
+       github.com/rezafaryabi &nearrow;
+      </a>
+
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="container footer">
+   <a class="brand footer-brand" href="#home"><span class="brand-mark">M</span><span>Mac<span class="green">Tavish</span></span></a>
+   <div class="footer-socials" aria-label="Social links">
+    <a class="social-link instagram" href="https://instagram.com/rezafaryabi" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="icon-fill"/></svg><span>Instagram</span></a>
+    <a class="social-link github" href="https://github.com/rezafaryabi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-fill" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.21 3.26.93.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg><span>GitHub</span></a>
+    <span class="social-link telegram unavailable" aria-label="Telegram username not provided"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-fill" d="M21.7 3.2 18.4 20c-.25 1.19-.92 1.48-1.86.92l-5.15-3.8-2.48 2.39c-.27.27-.5.5-1.02.5l.37-5.24 9.53-8.61c.41-.37-.09-.58-.63-.21L5.38 13.4.3 11.81c-1.1-.34-1.12-1.1.23-1.62L20.4 2.56c.92-.34 1.73.22 1.3.64Z"/></svg><span>Telegram</span></span>
+   </div>
+   <span>© <span id="year"></span> Reza Faryabi</span>
+   <span data-en="Made with curiosity, patience and code" data-fa="با علاقه، حوصله و کلی کد ساخته شده">با علاقه، حوصله و کلی کد ساخته شده</span>
+   <a data-en="Back to top ↑" data-fa="برگردیم بالا ↑" href="#home">بازگشت به بالا ↑</a>
+  </footer>
+  <dialog class="project-modal" id="project-modal">
+   <button aria-label="Close" class="modal-close" id="modal-close">
+    &times;
+   </button>
+   <span class="eyebrow" id="modal-kicker">
+    PROJECT DETAILS
+   </span>
+   <h2 id="modal-title">
+   </h2>
+   <p id="modal-description">
+   </p>
+   <div class="tech-tags" id="modal-tags">
+   </div>
+   <p class="modal-note" data-en="This summary reflects the current project scope. A dedicated repository link will be added when publicly released." data-fa="این معرفی بر اساس وضعیت فعلی پروژه نوشته شده است. لینک مخزن اختصاصی پس از انتشار عمومی اضافه می&zwnj;شود.">
+    این معرفی بر اساس وضعیت فعلی پروژه نوشته شده است. لینک مخزن اختصاصی پس از انتشار عمومی اضافه می&zwnj;شود.
+   </p>
+   <a class="text-link" href="https://github.com/rezafaryabi" rel="noopener noreferrer" target="_blank">
+    GitHub profile &nearrow;
+   </a>
+  </dialog>
+  <script defer="" src="assets/app.js">
+  </script>
+ </body>
+</html>
